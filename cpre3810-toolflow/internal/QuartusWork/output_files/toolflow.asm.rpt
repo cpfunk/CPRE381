@@ -1,5 +1,5 @@
 Assembler report for toolflow
-Mon Oct 19 23:22:31 2026
+Mon Nov 30 21:18:11 2026
 Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
 
 
@@ -38,7 +38,7 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------------------------+
 ; Assembler Summary                                             ;
 +-----------------------+---------------------------------------+
-; Assembler Status      ; Successful - Mon Oct 19 23:22:31 2026 ;
+; Assembler Status      ; Successful - Mon Nov 30 21:18:11 2026 ;
 ; Revision Name         ; toolflow                              ;
 ; Top-level Entity Name ; RISCV_Processor                       ;
 ; Family                ; Cyclone IV E                          ;
@@ -79,13 +79,13 @@ https://fpgasoftware.intel.com/eula.
 +-----------------------------------------------------------------------------+----------------+----------------+
 
 
-+-----------------------------------------------------------------------------------------+
-; Assembler Generated Files                                                               ;
-+-----------------------------------------------------------------------------------------+
-; File Name                                                                               ;
-+-----------------------------------------------------------------------------------------+
-; /home/jbiced3/cpre3810/cpre3810-toolflow/internal/QuartusWork/output_files/toolflow.sof ;
-+-----------------------------------------------------------------------------------------+
++--------------------------------------------------------------------------------------------------------------+
+; Assembler Generated Files                                                                                    ;
++--------------------------------------------------------------------------------------------------------------+
+; File Name                                                                                                    ;
++--------------------------------------------------------------------------------------------------------------+
+; /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/internal/QuartusWork/output_files/toolflow.sof ;
++--------------------------------------------------------------------------------------------------------------+
 
 
 +----------------------------------------+
@@ -93,8 +93,8 @@ https://fpgasoftware.intel.com/eula.
 +----------------+-----------------------+
 ; Option         ; Setting               ;
 +----------------+-----------------------+
-; JTAG usercode  ; 0x04153019            ;
-; Checksum       ; 0x04153019            ;
+; JTAG usercode  ; 0x03A2A2CD            ;
+; Checksum       ; 0x03A2A2CD            ;
 +----------------+-----------------------+
 
 
@@ -118,15 +118,15 @@ Info: Running Quartus Prime Assembler
     Info: Intel and sold by Intel or its authorized distributors.  Please
     Info: refer to the applicable agreement for further details, at
     Info: https://fpgasoftware.intel.com/eula.
-    Info: Processing started: Mon Oct 19 23:22:23 2026
+    Info: Processing started: Mon Nov 30 21:18:05 2026
 Info: Command: quartus_asm --read_settings_files=on --write_settings_files=off toolflow -c toolflow
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (115031): Writing out detailed assembly data for power analysis
 Info (115030): Assembler is generating device programming files
 Info: Quartus Prime Assembler was successful. 0 errors, 1 warning
-    Info: Peak virtual memory: 862 megabytes
-    Info: Processing ended: Mon Oct 19 23:22:31 2026
-    Info: Elapsed time: 00:00:08
+    Info: Peak virtual memory: 844 megabytes
+    Info: Processing ended: Mon Nov 30 21:18:12 2026
+    Info: Elapsed time: 00:00:07
     Info: Total CPU time (on all processors): 00:00:07
 
 

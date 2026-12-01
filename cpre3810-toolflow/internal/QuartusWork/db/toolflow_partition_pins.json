@@ -132,23 +132,11 @@
 					"strict" : false
 				},
 				{
-					"name" : "iInstAddr[8]",
+					"name" : "iCLK",
 					"strict" : false
 				},
 				{
-					"name" : "iInstLd",
-					"strict" : false
-				},
-				{
-					"name" : "iInstAddr[4]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstAddr[6]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstAddr[2]",
+					"name" : "iRST",
 					"strict" : false
 				},
 				{
@@ -156,7 +144,27 @@
 					"strict" : false
 				},
 				{
+					"name" : "iInstLd",
+					"strict" : false
+				},
+				{
 					"name" : "iInstAddr[7]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstAddr[3]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstAddr[6]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstAddr[8]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstAddr[4]",
 					"strict" : false
 				},
 				{
@@ -164,7 +172,7 @@
 					"strict" : false
 				},
 				{
-					"name" : "iInstAddr[3]",
+					"name" : "iInstAddr[2]",
 					"strict" : false
 				},
 				{
@@ -176,19 +184,11 @@
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[1]",
-					"strict" : false
-				},
-				{
-					"name" : "iCLK",
-					"strict" : false
-				},
-				{
-					"name" : "iRST",
-					"strict" : false
-				},
-				{
 					"name" : "iInstExt[0]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[1]",
 					"strict" : false
 				},
 				{
@@ -200,11 +200,7 @@
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[4]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[14]",
+					"name" : "iInstExt[13]",
 					"strict" : false
 				},
 				{
@@ -212,27 +208,15 @@
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[13]",
+					"name" : "iInstExt[4]",
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[5]",
+					"name" : "iInstExt[22]",
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[12]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[30]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[31]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[19]",
+					"name" : "iInstExt[23]",
 					"strict" : false
 				},
 				{
@@ -244,15 +228,23 @@
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[23]",
-					"strict" : false
-				},
-				{
 					"name" : "iInstExt[24]",
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[22]",
+					"name" : "iInstExt[5]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[7]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[15]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[16]",
 					"strict" : false
 				},
 				{
@@ -264,11 +256,39 @@
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[15]",
+					"name" : "iInstExt[19]",
 					"strict" : false
 				},
 				{
-					"name" : "iInstExt[16]",
+					"name" : "iInstExt[12]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[14]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[8]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[9]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[11]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[10]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[30]",
+					"strict" : false
+				},
+				{
+					"name" : "iInstExt[31]",
 					"strict" : false
 				},
 				{
@@ -289,26 +309,6 @@
 				},
 				{
 					"name" : "iInstExt[25]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[7]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[11]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[10]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[9]",
-					"strict" : false
-				},
-				{
-					"name" : "iInstExt[8]",
 					"strict" : false
 				}
 			]
