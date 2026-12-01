@@ -12,3 +12,4 @@
 # // of the Customer's facilities without the express written permission of SISW,
 # // and may not be used in any way not expressly authorized by SISW.
 # //
+add wave -position insertpoint vsim:/tb/MyRiscv/*
