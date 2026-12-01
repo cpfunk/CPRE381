@@ -15,181 +15,230 @@ Info: Running Quartus Prime Analysis & Synthesis
     Info: Intel and sold by Intel or its authorized distributors.  Please
     Info: refer to the applicable agreement for further details, at
     Info: https://fpgasoftware.intel.com/eula.
-    Info: Processing started: Mon Oct 19 22:18:49 2026
+    Info: Processing started: Mon Nov 30 21:04:51 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off toolflow -c toolflow
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 4 of the 4 processors detected
-Info (12021): Found 2 design units, including 0 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/RISCV_types.vhd
-    Info (12022): Found design unit 1: RISCV_types File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/RISCV_types.vhd Line: 15
-    Info (12022): Found design unit 2: RISCV_types-body File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/RISCV_types.vhd Line: 32
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd
-    Info (12022): Found design unit 1: RISCV_Processor-structure File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 36
-    Info (12023): Found entity 1: RISCV_Processor File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 25
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/mem.vhd
-    Info (12022): Found design unit 1: mem-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/mem.vhd Line: 29
-    Info (12023): Found entity 1: mem File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/mem.vhd Line: 8
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/add_sub_32bit.vhd
-    Info (12022): Found design unit 1: ADD_SUB_32BIT-structural File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/add_sub_32bit.vhd Line: 18
-    Info (12023): Found entity 1: ADD_SUB_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/add_sub_32bit.vhd Line: 4
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_1bit.vhd
-    Info (12022): Found design unit 1: adder_1bit-structural File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 14
-    Info (12023): Found entity 1: adder_1bit File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 4
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_32bit.vhd
-    Info (12022): Found design unit 1: ADDER_32BIT-structural File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_32bit.vhd Line: 18
-    Info (12023): Found entity 1: ADDER_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_32bit.vhd Line: 4
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/alu_32bit.vhd
-    Info (12022): Found design unit 1: ALU_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 32
-    Info (12023): Found entity 1: ALU_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 6
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/and_32bit.vhd
-    Info (12022): Found design unit 1: AND_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/and_32bit.vhd Line: 18
-    Info (12023): Found entity 1: AND_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/and_32bit.vhd Line: 6
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/andg2.vhd
-    Info (12022): Found design unit 1: andg2-dataflow File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/andg2.vhd Line: 31
-    Info (12023): Found entity 1: andg2 File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/andg2.vhd Line: 23
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/bus_mux_Nto1.vhd
-    Info (12022): Found design unit 1: BUS_MUX_NTO1-structure File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/bus_mux_Nto1.vhd Line: 21
-    Info (12023): Found entity 1: BUS_MUX_NTO1 File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/bus_mux_Nto1.vhd Line: 8
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/control_unit.vhd
-    Info (12022): Found design unit 1: control_unit-dataflow File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/control_unit.vhd Line: 55
-    Info (12023): Found entity 1: control_unit File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/control_unit.vhd Line: 16
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/decoder_1toN.vhd
-    Info (12022): Found design unit 1: DECODER_1TON-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/decoder_1toN.vhd Line: 18
-    Info (12023): Found entity 1: DECODER_1TON File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/decoder_1toN.vhd Line: 6
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/dffg.vhd
-    Info (12022): Found design unit 1: dffg-mixed File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/dffg.vhd Line: 33
-    Info (12023): Found entity 1: dffg File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/dffg.vhd Line: 23
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/dmem_system.vhd
-    Info (12022): Found design unit 1: dmem_subsystem-structural File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/dmem_system.vhd Line: 37
-    Info (12023): Found entity 1: dmem_subsystem File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/dmem_system.vhd Line: 14
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/flip_32bit.vhd
-    Info (12022): Found design unit 1: FLIP_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/flip_32bit.vhd Line: 16
-    Info (12023): Found entity 1: FLIP_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/flip_32bit.vhd Line: 5
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/imm_ctrl.vhd
-    Info (12022): Found design unit 1: IMM_CTRL-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/imm_ctrl.vhd Line: 23
-    Info (12023): Found entity 1: IMM_CTRL File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/imm_ctrl.vhd Line: 6
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/invg.vhd
-    Info (12022): Found design unit 1: invg-dataflow File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/invg.vhd Line: 30
-    Info (12023): Found entity 1: invg File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/invg.vhd Line: 23
-Info (12021): Found 3 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/mux2t1.vhd
-    Info (12022): Found design unit 1: mux2t1-structural File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/mux2t1.vhd Line: 13
-    Info (12022): Found design unit 2: mux2t1-dataflow File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/mux2t1.vhd Line: 70
-    Info (12023): Found entity 1: mux2t1 File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/mux2t1.vhd Line: 4
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/mux2t1_N.vhd
-    Info (12022): Found design unit 1: mux2t1_N-structural File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/mux2t1_N.vhd Line: 30
-    Info (12023): Found entity 1: mux2t1_N File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/mux2t1_N.vhd Line: 21
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd
-    Info (12022): Found design unit 1: ONES_COMP_32BIT-structural File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd Line: 13
-    Info (12023): Found entity 1: ONES_COMP_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd Line: 4
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/or_32bit.vhd
-    Info (12022): Found design unit 1: OR_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/or_32bit.vhd Line: 18
-    Info (12023): Found entity 1: OR_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/or_32bit.vhd Line: 6
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/org2.vhd
-    Info (12022): Found design unit 1: org2-dataflow File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/org2.vhd Line: 31
-    Info (12023): Found entity 1: org2 File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/org2.vhd Line: 23
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/pc.vhd
-    Info (12022): Found design unit 1: PC-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/pc.vhd Line: 21
-    Info (12023): Found entity 1: PC File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/pc.vhd Line: 8
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg.vhd
-    Info (12022): Found design unit 1: reg-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg.vhd Line: 15
-    Info (12023): Found entity 1: reg File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg.vhd Line: 4
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg_file.vhd
-    Info (12022): Found design unit 1: reg_file-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg_file.vhd Line: 22
-    Info (12023): Found entity 1: reg_file File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg_file.vhd Line: 6
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/regs.vhd
-    Info (12022): Found design unit 1: REGS-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/regs.vhd Line: 19
-    Info (12023): Found entity 1: REGS File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/regs.vhd Line: 5
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd
-    Info (12022): Found design unit 1: SHIFT_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 21
-    Info (12023): Found entity 1: SHIFT_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 7
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_right_fixed.vhd
-    Info (12022): Found design unit 1: SHIFT_RIGHT_FIXED-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_right_fixed.vhd Line: 21
-    Info (12023): Found entity 1: SHIFT_RIGHT_FIXED File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_right_fixed.vhd Line: 8
-Info (12021): Found 2 design units, including 0 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/std_logic_vector_array.vhd
-    Info (12022): Found design unit 1: std_logic_vector_array File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/std_logic_vector_array.vhd Line: 4
-    Info (12022): Found design unit 2: std_logic_vector_array-body File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/std_logic_vector_array.vhd Line: 8
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/subword_read.vhd
-    Info (12022): Found design unit 1: subword_read-dataflow File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/subword_read.vhd Line: 24
-    Info (12023): Found entity 1: subword_read File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/subword_read.vhd Line: 14
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/subword_write.vhd
-    Info (12022): Found design unit 1: subword_write-dataflow File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/subword_write.vhd Line: 27
-    Info (12023): Found entity 1: subword_write File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/subword_write.vhd Line: 14
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/xor_32bit.vhd
-    Info (12022): Found design unit 1: XOR_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/xor_32bit.vhd Line: 18
-    Info (12023): Found entity 1: XOR_32BIT File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/xor_32bit.vhd Line: 6
-Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/xorg2.vhd
-    Info (12022): Found design unit 1: xorg2-dataflow File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/xorg2.vhd Line: 31
-    Info (12023): Found entity 1: xorg2 File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/xorg2.vhd Line: 23
+Info (12021): Found 2 design units, including 0 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/RISCV_types.vhd
+    Info (12022): Found design unit 1: RISCV_types File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/RISCV_types.vhd Line: 15
+    Info (12022): Found design unit 2: RISCV_types-body File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/RISCV_types.vhd Line: 88
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd
+    Info (12022): Found design unit 1: RISCV_Processor-structure File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 35
+    Info (12023): Found entity 1: RISCV_Processor File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 24
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/mem.vhd
+    Info (12022): Found design unit 1: mem-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/mem.vhd Line: 29
+    Info (12023): Found entity 1: mem File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/mem.vhd Line: 8
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/add_sub_32bit.vhd
+    Info (12022): Found design unit 1: ADD_SUB_32BIT-structural File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/add_sub_32bit.vhd Line: 18
+    Info (12023): Found entity 1: ADD_SUB_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/add_sub_32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd
+    Info (12022): Found design unit 1: adder_1bit-structural File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 14
+    Info (12023): Found entity 1: adder_1bit File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_32bit.vhd
+    Info (12022): Found design unit 1: ADDER_32BIT-structural File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_32bit.vhd Line: 18
+    Info (12023): Found entity 1: ADDER_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_32bit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd
+    Info (12022): Found design unit 1: ALU_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 32
+    Info (12023): Found entity 1: ALU_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/and_32bit.vhd
+    Info (12022): Found design unit 1: AND_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/and_32bit.vhd Line: 18
+    Info (12023): Found entity 1: AND_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/and_32bit.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/andg2.vhd
+    Info (12022): Found design unit 1: andg2-dataflow File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/andg2.vhd Line: 31
+    Info (12023): Found entity 1: andg2 File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/andg2.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/branch_unit.vhd
+    Info (12022): Found design unit 1: BRANCH_UNIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/branch_unit.vhd Line: 19
+    Info (12023): Found entity 1: BRANCH_UNIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/branch_unit.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/bus_mux_Nto1.vhd
+    Info (12022): Found design unit 1: BUS_MUX_NTO1-structure File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/bus_mux_Nto1.vhd Line: 21
+    Info (12023): Found entity 1: BUS_MUX_NTO1 File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/bus_mux_Nto1.vhd Line: 8
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/control_unit.vhd
+    Info (12022): Found design unit 1: control_unit-dataflow File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/control_unit.vhd Line: 30
+    Info (12023): Found entity 1: control_unit File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/control_unit.vhd Line: 17
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_hazard_unit.vhd
+    Info (12022): Found design unit 1: CTRL_HAZARD_UNIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_hazard_unit.vhd Line: 13
+    Info (12023): Found entity 1: CTRL_HAZARD_UNIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_hazard_unit.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_sigs_reg.vhd
+    Info (12022): Found design unit 1: CTRL_SIGS_REG-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_sigs_reg.vhd Line: 22
+    Info (12023): Found entity 1: CTRL_SIGS_REG File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_sigs_reg.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/data_hazard_unit.vhd
+    Info (12022): Found design unit 1: DATA_HAZARD_UNIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/data_hazard_unit.vhd Line: 18
+    Info (12023): Found entity 1: DATA_HAZARD_UNIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/data_hazard_unit.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/de_ex_reg.vhd
+    Info (12022): Found design unit 1: DE_EX_REG-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/de_ex_reg.vhd Line: 28
+    Info (12023): Found entity 1: DE_EX_REG File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/de_ex_reg.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/decoder_1toN.vhd
+    Info (12022): Found design unit 1: DECODER_1TON-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/decoder_1toN.vhd Line: 18
+    Info (12023): Found entity 1: DECODER_1TON File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/decoder_1toN.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dffg.vhd
+    Info (12022): Found design unit 1: dffg-mixed File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dffg.vhd Line: 33
+    Info (12023): Found entity 1: dffg File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dffg.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dffg_rst_hi.vhd
+    Info (12022): Found design unit 1: dffg_rst_hi-mixed File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dffg_rst_hi.vhd Line: 33
+    Info (12023): Found entity 1: dffg_rst_hi File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dffg_rst_hi.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dmem_system.vhd
+    Info (12022): Found design unit 1: dmem_subsystem-structural File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dmem_system.vhd Line: 37
+    Info (12023): Found entity 1: dmem_subsystem File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dmem_system.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ex_mem_reg.vhd
+    Info (12022): Found design unit 1: EX_MEM_REG-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ex_mem_reg.vhd Line: 25
+    Info (12023): Found entity 1: EX_MEM_REG File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ex_mem_reg.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/flip_32bit.vhd
+    Info (12022): Found design unit 1: FLIP_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/flip_32bit.vhd Line: 16
+    Info (12023): Found entity 1: FLIP_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/flip_32bit.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/fwd_unit.vhd
+    Info (12022): Found design unit 1: FWD_UNIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/fwd_unit.vhd Line: 25
+    Info (12023): Found entity 1: FWD_UNIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/fwd_unit.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/if_de_reg.vhd
+    Info (12022): Found design unit 1: IF_DE_REG-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/if_de_reg.vhd Line: 25
+    Info (12023): Found entity 1: IF_DE_REG File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/if_de_reg.vhd Line: 11
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/imm_ctrl.vhd
+    Info (12022): Found design unit 1: IMM_CTRL-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/imm_ctrl.vhd Line: 23
+    Info (12023): Found entity 1: IMM_CTRL File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/imm_ctrl.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/invg.vhd
+    Info (12022): Found design unit 1: invg-dataflow File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/invg.vhd Line: 30
+    Info (12023): Found entity 1: invg File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/invg.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mem_wb_reg.vhd
+    Info (12022): Found design unit 1: MEM_WB_REG-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mem_wb_reg.vhd Line: 24
+    Info (12023): Found entity 1: MEM_WB_REG File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mem_wb_reg.vhd Line: 11
+Info (12021): Found 3 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mux2t1.vhd
+    Info (12022): Found design unit 1: mux2t1-structural File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mux2t1.vhd Line: 13
+    Info (12022): Found design unit 2: mux2t1-dataflow File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mux2t1.vhd Line: 70
+    Info (12023): Found entity 1: mux2t1 File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mux2t1.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mux2t1_N.vhd
+    Info (12022): Found design unit 1: mux2t1_N-structural File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mux2t1_N.vhd Line: 30
+    Info (12023): Found entity 1: mux2t1_N File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/mux2t1_N.vhd Line: 21
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd
+    Info (12022): Found design unit 1: ONES_COMP_32BIT-structural File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd Line: 13
+    Info (12023): Found entity 1: ONES_COMP_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/or_32bit.vhd
+    Info (12022): Found design unit 1: OR_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/or_32bit.vhd Line: 18
+    Info (12023): Found entity 1: OR_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/or_32bit.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/org2.vhd
+    Info (12022): Found design unit 1: org2-dataflow File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/org2.vhd Line: 31
+    Info (12023): Found entity 1: org2 File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/org2.vhd Line: 23
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/pc.vhd
+    Info (12022): Found design unit 1: PC-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/pc.vhd Line: 21
+    Info (12023): Found entity 1: PC File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/pc.vhd Line: 8
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg.vhd
+    Info (12022): Found design unit 1: reg-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg.vhd Line: 15
+    Info (12023): Found entity 1: reg File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg_file.vhd
+    Info (12022): Found design unit 1: reg_file-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg_file.vhd Line: 22
+    Info (12023): Found entity 1: reg_file File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg_file.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/regs.vhd
+    Info (12022): Found design unit 1: REGS-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/regs.vhd Line: 19
+    Info (12023): Found entity 1: REGS File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/regs.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd
+    Info (12022): Found design unit 1: SHIFT_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 21
+    Info (12023): Found entity 1: SHIFT_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 7
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_right_fixed.vhd
+    Info (12022): Found design unit 1: SHIFT_RIGHT_FIXED-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_right_fixed.vhd Line: 21
+    Info (12023): Found entity 1: SHIFT_RIGHT_FIXED File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_right_fixed.vhd Line: 8
+Info (12021): Found 2 design units, including 0 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/std_logic_vector_array.vhd
+    Info (12022): Found design unit 1: std_logic_vector_array File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/std_logic_vector_array.vhd Line: 4
+    Info (12022): Found design unit 2: std_logic_vector_array-body File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/std_logic_vector_array.vhd Line: 8
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/subword_read.vhd
+    Info (12022): Found design unit 1: subword_read-dataflow File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/subword_read.vhd Line: 24
+    Info (12023): Found entity 1: subword_read File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/subword_read.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/subword_write.vhd
+    Info (12022): Found design unit 1: subword_write-dataflow File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/subword_write.vhd Line: 27
+    Info (12023): Found entity 1: subword_write File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/subword_write.vhd Line: 14
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/xor_32bit.vhd
+    Info (12022): Found design unit 1: XOR_32BIT-rtl File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/xor_32bit.vhd Line: 18
+    Info (12023): Found entity 1: XOR_32BIT File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/xor_32bit.vhd Line: 6
+Info (12021): Found 2 design units, including 1 entities, in source file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/xorg2.vhd
+    Info (12022): Found design unit 1: xorg2-dataflow File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/xorg2.vhd Line: 31
+    Info (12023): Found entity 1: xorg2 File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/xorg2.vhd Line: 23
 Info (12127): Elaborating entity "RISCV_Processor" for the top level hierarchy
-Warning (10036): Verilog HDL or VHDL warning at RISCV_Processor.vhd(58): object "s_Ovfl" assigned a value but never read File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 58
-Info (12128): Elaborating entity "mem" for hierarchy "mem:IMem" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 305
-Info (12128): Elaborating entity "subword_write" for hierarchy "subword_write:u_subword_write" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 319
-Info (12128): Elaborating entity "subword_read" for hierarchy "subword_read:u_subword_read" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 338
-Info (12128): Elaborating entity "control_unit" for hierarchy "control_unit:IDECODE" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 355
-Info (12128): Elaborating entity "reg_file" for hierarchy "reg_file:REG_FILE_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 382
-Info (12128): Elaborating entity "DECODER_1TON" for hierarchy "reg_file:REG_FILE_inst|DECODER_1TON:DECODER0" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg_file.vhd Line: 67
-Info (12128): Elaborating entity "REGS" for hierarchy "reg_file:REG_FILE_inst|REGS:REGS0" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg_file.vhd Line: 77
-Info (12128): Elaborating entity "reg" for hierarchy "reg_file:REG_FILE_inst|REGS:REGS0|reg:reg_1" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/regs.vhd Line: 42
-Info (12128): Elaborating entity "dffg" for hierarchy "reg_file:REG_FILE_inst|REGS:REGS0|reg:reg_1|dffg:\g_reg:0:dff_i" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg.vhd Line: 30
-Info (12128): Elaborating entity "BUS_MUX_NTO1" for hierarchy "reg_file:REG_FILE_inst|BUS_MUX_NTO1:BUS_MUX0" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/reg_file.vhd Line: 90
-Info (12128): Elaborating entity "BUS_MUX_NTO1" for hierarchy "BUS_MUX_NTO1:REG_SRC_MUX" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 400
-Info (12128): Elaborating entity "IMM_CTRL" for hierarchy "IMM_CTRL:IMM_CTRL_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 417
-Info (12128): Elaborating entity "BUS_MUX_NTO1" for hierarchy "BUS_MUX_NTO1:ALU_SRC_PC_MUX" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 424
-Info (12128): Elaborating entity "ALU_32BIT" for hierarchy "ALU_32BIT:ALU" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 454
-Info (12128): Elaborating entity "ADD_SUB_32BIT" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 118
-Info (12128): Elaborating entity "ONES_COMP_32BIT" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ONES_COMP_32BIT:ones_comp0" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/add_sub_32bit.vhd Line: 47
-Info (12128): Elaborating entity "invg" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ONES_COMP_32BIT:ones_comp0|invg:\g_32BIT_ones_comp:0:inv_i" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd Line: 38
-Info (12128): Elaborating entity "mux2t1" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ONES_COMP_32BIT:ones_comp0|mux2t1:\g_32BIT_ones_comp:0:mux_i" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd Line: 43
-Info (12128): Elaborating entity "ADDER_32BIT" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ADDER_32BIT:adder0" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/add_sub_32bit.vhd Line: 57
-Info (12128): Elaborating entity "adder_1bit" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ADDER_32BIT:adder0|adder_1bit:\g_32BIT_adder:0:adder_i" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_32bit.vhd Line: 39
-Info (12128): Elaborating entity "andg2" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ADDER_32BIT:adder0|adder_1bit:\g_32BIT_adder:0:adder_i|andg2:and0" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 48
-Info (12128): Elaborating entity "org2" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ADDER_32BIT:adder0|adder_1bit:\g_32BIT_adder:0:adder_i|org2:or0" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 69
-Info (12128): Elaborating entity "xorg2" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ADDER_32BIT:adder0|adder_1bit:\g_32BIT_adder:0:adder_i|xorg2:xor0" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 96
-Info (12128): Elaborating entity "XOR_32BIT" for hierarchy "ALU_32BIT:ALU|XOR_32BIT:XOR_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 131
-Info (12128): Elaborating entity "SHIFT_32BIT" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 141
-Info (12128): Elaborating entity "FLIP_32BIT" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|FLIP_32BIT:FLIP_32BIT_IN" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 50
-Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:0:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
-Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:1:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
-Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:2:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
-Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:3:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
-Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:4:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
-Info (12128): Elaborating entity "OR_32BIT" for hierarchy "ALU_32BIT:ALU|OR_32BIT:OR_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 154
-Info (12128): Elaborating entity "AND_32BIT" for hierarchy "ALU_32BIT:ALU|AND_32BIT:AND_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 164
-Info (12128): Elaborating entity "PC" for hierarchy "PC:PC_inst" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 469
+Warning (10036): Verilog HDL or VHDL warning at RISCV_Processor.vhd(41): object "s_DMemOut" assigned a value but never read File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 41
+Warning (10036): Verilog HDL or VHDL warning at RISCV_Processor.vhd(51): object "s_Inst" assigned a value but never read File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 51
+Warning (10036): Verilog HDL or VHDL warning at RISCV_Processor.vhd(57): object "s_Ovfl" assigned a value but never read File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 57
+Info (12128): Elaborating entity "PC" for hierarchy "PC:PC_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 384
+Info (12128): Elaborating entity "reg" for hierarchy "PC:PC_inst|reg:reg_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/pc.vhd Line: 38
+Info (12128): Elaborating entity "dffg" for hierarchy "PC:PC_inst|reg:reg_inst|dffg:\g_reg:0:dff_i" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg.vhd Line: 30
+Info (12128): Elaborating entity "BUS_MUX_NTO1" for hierarchy "BUS_MUX_NTO1:PC_J_REG_MUX" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 398
+Info (12128): Elaborating entity "ADDER_32BIT" for hierarchy "ADDER_32BIT:ADD_4_ADDER" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 422
+Info (12128): Elaborating entity "adder_1bit" for hierarchy "ADDER_32BIT:ADD_4_ADDER|adder_1bit:\g_32BIT_adder:0:adder_i" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_32bit.vhd Line: 39
+Info (12128): Elaborating entity "andg2" for hierarchy "ADDER_32BIT:ADD_4_ADDER|adder_1bit:\g_32BIT_adder:0:adder_i|andg2:and0" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 48
+Info (12128): Elaborating entity "org2" for hierarchy "ADDER_32BIT:ADD_4_ADDER|adder_1bit:\g_32BIT_adder:0:adder_i|org2:or0" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 69
+Info (12128): Elaborating entity "invg" for hierarchy "ADDER_32BIT:ADD_4_ADDER|adder_1bit:\g_32BIT_adder:0:adder_i|invg:not0" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 76
+Info (12128): Elaborating entity "xorg2" for hierarchy "ADDER_32BIT:ADD_4_ADDER|adder_1bit:\g_32BIT_adder:0:adder_i|xorg2:xor0" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd Line: 96
+Info (12128): Elaborating entity "mem" for hierarchy "mem:IMem" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 449
+Info (12128): Elaborating entity "IF_DE_REG" for hierarchy "IF_DE_REG:IF_DE_REG_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 474
+Info (12128): Elaborating entity "control_unit" for hierarchy "control_unit:IDECODE" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 489
+Info (12128): Elaborating entity "reg_file" for hierarchy "reg_file:REG_FILE_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 504
+Info (12128): Elaborating entity "DECODER_1TON" for hierarchy "reg_file:REG_FILE_inst|DECODER_1TON:DECODER0" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg_file.vhd Line: 67
+Info (12128): Elaborating entity "REGS" for hierarchy "reg_file:REG_FILE_inst|REGS:REGS0" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg_file.vhd Line: 77
+Info (12128): Elaborating entity "BUS_MUX_NTO1" for hierarchy "reg_file:REG_FILE_inst|BUS_MUX_NTO1:BUS_MUX0" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/reg_file.vhd Line: 108
+Info (12128): Elaborating entity "IMM_CTRL" for hierarchy "IMM_CTRL:IMM_CTRL_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 522
+Info (12128): Elaborating entity "DE_EX_REG" for hierarchy "DE_EX_REG:DE_EX_REG_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 537
+Info (12128): Elaborating entity "reg" for hierarchy "DE_EX_REG:DE_EX_REG_inst|reg:OPCODE_REG" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/de_ex_reg.vhd Line: 70
+Info (12128): Elaborating entity "reg" for hierarchy "DE_EX_REG:DE_EX_REG_inst|reg:FUNC3_REG" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/de_ex_reg.vhd Line: 82
+Info (12128): Elaborating entity "CTRL_SIGS_REG" for hierarchy "DE_EX_REG:DE_EX_REG_inst|CTRL_SIGS_REG:CTRL_SIGS_REG_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/de_ex_reg.vhd Line: 94
+Info (12128): Elaborating entity "dffg_rst_hi" for hierarchy "DE_EX_REG:DE_EX_REG_inst|CTRL_SIGS_REG:CTRL_SIGS_REG_inst|dffg_rst_hi:HALT_N_REG" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_sigs_reg.vhd Line: 86
+Info (12128): Elaborating entity "reg" for hierarchy "DE_EX_REG:DE_EX_REG_inst|CTRL_SIGS_REG:CTRL_SIGS_REG_inst|reg:STD_LOGIC_SIGS" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_sigs_reg.vhd Line: 95
+Info (12128): Elaborating entity "reg" for hierarchy "DE_EX_REG:DE_EX_REG_inst|CTRL_SIGS_REG:CTRL_SIGS_REG_inst|reg:REG_SRC_REG" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_sigs_reg.vhd Line: 107
+Info (12128): Elaborating entity "reg" for hierarchy "DE_EX_REG:DE_EX_REG_inst|CTRL_SIGS_REG:CTRL_SIGS_REG_inst|reg:ALU_CTRL_REG" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ctrl_sigs_reg.vhd Line: 119
+Info (12128): Elaborating entity "reg" for hierarchy "DE_EX_REG:DE_EX_REG_inst|reg:RS1_REG" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/de_ex_reg.vhd Line: 153
+Info (12128): Elaborating entity "BUS_MUX_NTO1" for hierarchy "BUS_MUX_NTO1:ALU_SEL_S1_MUX" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 553
+Info (12128): Elaborating entity "ALU_32BIT" for hierarchy "ALU_32BIT:ALU" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 604
+Info (12128): Elaborating entity "ADD_SUB_32BIT" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 118
+Info (12128): Elaborating entity "ONES_COMP_32BIT" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ONES_COMP_32BIT:ones_comp0" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/add_sub_32bit.vhd Line: 47
+Info (12128): Elaborating entity "mux2t1" for hierarchy "ALU_32BIT:ALU|ADD_SUB_32BIT:ADD_SUB_32BIT_inst|ONES_COMP_32BIT:ones_comp0|mux2t1:\g_32BIT_ones_comp:0:mux_i" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd Line: 43
+Info (12128): Elaborating entity "XOR_32BIT" for hierarchy "ALU_32BIT:ALU|XOR_32BIT:XOR_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 131
+Info (12128): Elaborating entity "SHIFT_32BIT" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 141
+Info (12128): Elaborating entity "FLIP_32BIT" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|FLIP_32BIT:FLIP_32BIT_IN" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 50
+Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:0:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
+Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:1:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
+Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:2:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
+Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:3:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
+Info (12128): Elaborating entity "SHIFT_RIGHT_FIXED" for hierarchy "ALU_32BIT:ALU|SHIFT_32BIT:SHIFT_32BIT_inst|SHIFT_RIGHT_FIXED:\G_LOG_SHIFT_32BIT:4:SHIFT_LEFT_FIXED_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd Line: 63
+Info (12128): Elaborating entity "OR_32BIT" for hierarchy "ALU_32BIT:ALU|OR_32BIT:OR_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 154
+Info (12128): Elaborating entity "AND_32BIT" for hierarchy "ALU_32BIT:ALU|AND_32BIT:AND_32BIT_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd Line: 164
+Info (12128): Elaborating entity "FWD_UNIT" for hierarchy "FWD_UNIT:FWD_UNIT_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 619
+Info (12128): Elaborating entity "BRANCH_UNIT" for hierarchy "BRANCH_UNIT:BRANCH_UNIT_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 637
+Info (12128): Elaborating entity "CTRL_HAZARD_UNIT" for hierarchy "CTRL_HAZARD_UNIT:CTRL_HAZARD_UNIT_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 649
+Info (12128): Elaborating entity "EX_MEM_REG" for hierarchy "EX_MEM_REG:EX_MEM_REG_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 681
+Info (12128): Elaborating entity "subword_write" for hierarchy "subword_write:u_subword_write" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 697
+Info (12128): Elaborating entity "subword_read" for hierarchy "subword_read:u_subword_read" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 716
+Info (12128): Elaborating entity "MEM_WB_REG" for hierarchy "MEM_WB_REG:MEM_WB_REG_inst" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 729
+Info (13000): Registers with preset signals will power-up high File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/dffg_rst_hi.vhd Line: 53
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
 Info (286030): Timing-Driven Synthesis is running
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
 Warning (21074): Design contains 22 input pin(s) that do not drive logic
-    Warning (15610): No output dependent on input pin "iInstAddr[0]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[1]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[12]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[13]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[14]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[15]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[16]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[17]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[18]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[19]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[20]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[21]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[22]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[23]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[24]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[25]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[26]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[27]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[28]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[29]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[30]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-    Warning (15610): No output dependent on input pin "iInstAddr[31]" File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 30
-Info (21057): Implemented 117882 device resources after synthesis - the final resource count might be different
+    Warning (15610): No output dependent on input pin "iInstAddr[0]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[1]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[12]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[13]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[14]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[15]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[16]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[17]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[18]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[19]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[20]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[21]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[22]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[23]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[24]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[25]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[26]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[27]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[28]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[29]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[30]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+    Warning (15610): No output dependent on input pin "iInstAddr[31]" File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 29
+Info (21057): Implemented 119088 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 67 input pins
     Info (21059): Implemented 32 output pins
-    Info (21061): Implemented 117783 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 25 warnings
-    Info: Peak virtual memory: 1155 megabytes
-    Info: Processing ended: Mon Oct 19 22:26:24 2026
-    Info: Elapsed time: 00:07:35
-    Info: Total CPU time (on all processors): 00:07:33
+    Info (21061): Implemented 118989 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 27 warnings
+    Info: Peak virtual memory: 1167 megabytes
+    Info: Processing ended: Mon Nov 30 21:07:55 2026
+    Info: Elapsed time: 00:03:04
+    Info: Total CPU time (on all processors): 00:03:01
 Info: *******************************************************************
 Info: Running Quartus Prime Fitter
     Info: Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
@@ -207,7 +256,7 @@ Info: Running Quartus Prime Fitter
     Info: Intel and sold by Intel or its authorized distributors.  Please
     Info: refer to the applicable agreement for further details, at
     Info: https://fpgasoftware.intel.com/eula.
-    Info: Processing started: Mon Oct 19 22:26:25 2026
+    Info: Processing started: Mon Nov 30 21:07:56 2026
 Info: Command: quartus_fit --read_settings_files=on --write_settings_files=off toolflow -c toolflow
 Info: qfit2_default_script.tcl version: #1
 Info: Project  = toolflow
@@ -242,9 +291,9 @@ Info (332111): Found 1 clocks
     Info (332111):   Period   Clock Name
     Info (332111): ======== ============
     Info (332111):   20.000         iCLK
-Info (176353): Automatically promoted node iCLK~input (placed in PIN J1 (CLK1, DIFFCLK_0n)) File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 27
+Info (176353): Automatically promoted node iCLK~input (placed in PIN J1 (CLK1, DIFFCLK_0n)) File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 26
     Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G2
-Info (176353): Automatically promoted node iRST~input (placed in PIN Y2 (CLK2, DIFFCLK_1p)) File: /home/jbiced3/cpre3810/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 28
+Info (176353): Automatically promoted node iRST~input (placed in PIN Y2 (CLK2, DIFFCLK_1p)) File: /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd Line: 27
     Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G4
 Info (176233): Starting register packing
 Info (176235): Finished register packing
@@ -262,30 +311,32 @@ Info (176215): I/O bank details before I/O pin placement
         Info (176213): I/O bank number 6 does not use VREF pins and has undetermined VCCIO pins. 1 total pin(s) used --  57 pins available
         Info (176213): I/O bank number 7 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  72 pins available
         Info (176213): I/O bank number 8 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  71 pins available
-Info (171121): Fitter preparation operations ending: elapsed time is 00:01:18
+Info (171121): Fitter preparation operations ending: elapsed time is 00:01:15
 Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
 Info (170189): Fitter placement preparation operations beginning
-Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:32
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:31
 Info (170191): Fitter placement operations beginning
 Info (170137): Fitter placement was successful
-Info (170192): Fitter placement operations ending: elapsed time is 00:05:37
+Info (170192): Fitter placement operations ending: elapsed time is 00:03:47
 Info (170193): Fitter routing operations beginning
-Info (170195): Router estimated average interconnect usage is 43% of the available device resources
-    Info (170196): Router estimated peak interconnect usage is 65% of the available device resources in the region that extends from location X69_Y24 to location X80_Y36
-Info (170202): The Fitter performed an Auto Fit compilation.  No optimizations were skipped because the design's timing and routability requirements required full optimization.
-Info (170194): Fitter routing operations ending: elapsed time is 00:46:50
-Info (11888): Total time spent on timing analysis during the Fitter is 1204.13 seconds.
+Info (170195): Router estimated average interconnect usage is 33% of the available device resources
+    Info (170196): Router estimated peak interconnect usage is 51% of the available device resources in the region that extends from location X81_Y49 to location X91_Y60
+Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info (170201): Optimizations that may affect the design's routability were skipped
+    Info (170200): Optimizations that may affect the design's timing were skipped
+Info (170194): Fitter routing operations ending: elapsed time is 00:03:06
+Info (11888): Total time spent on timing analysis during the Fitter is 32.93 seconds.
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
 Info (334003): Started post-fitting delay annotation
 Info (334004): Delay annotation completed successfully
-Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:30
-Info (144001): Generated suppressed messages file /home/jbiced3/cpre3810/cpre3810-toolflow/internal/QuartusWork/output_files/toolflow.fit.smsg
+Info (11218): Fitter post-fit operations ending: elapsed time is 00:00:28
+Info (144001): Generated suppressed messages file /home/jbiced3/cpre3810/cpre3810-git/CPRE381/cpre3810-toolflow/internal/QuartusWork/output_files/toolflow.fit.smsg
 Info: Quartus Prime Fitter was successful. 0 errors, 3 warnings
-    Info: Peak virtual memory: 2686 megabytes
-    Info: Processing ended: Mon Oct 19 23:22:20 2026
-    Info: Elapsed time: 00:55:55
-    Info: Total CPU time (on all processors): 02:18:08
+    Info: Peak virtual memory: 2464 megabytes
+    Info: Processing ended: Mon Nov 30 21:18:03 2026
+    Info: Elapsed time: 00:10:07
+    Info: Total CPU time (on all processors): 00:25:50
 Info: *******************************************************************
 Info: Running Quartus Prime Assembler
     Info: Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
@@ -303,13 +354,13 @@ Info: Running Quartus Prime Assembler
     Info: Intel and sold by Intel or its authorized distributors.  Please
     Info: refer to the applicable agreement for further details, at
     Info: https://fpgasoftware.intel.com/eula.
-    Info: Processing started: Mon Oct 19 23:22:23 2026
+    Info: Processing started: Mon Nov 30 21:18:05 2026
 Info: Command: quartus_asm --read_settings_files=on --write_settings_files=off toolflow -c toolflow
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (115031): Writing out detailed assembly data for power analysis
 Info (115030): Assembler is generating device programming files
 Info: Quartus Prime Assembler was successful. 0 errors, 1 warning
-    Info: Peak virtual memory: 862 megabytes
-    Info: Processing ended: Mon Oct 19 23:22:31 2026
-    Info: Elapsed time: 00:00:08
+    Info: Peak virtual memory: 844 megabytes
+    Info: Processing ended: Mon Nov 30 21:18:12 2026
+    Info: Elapsed time: 00:00:07
     Info: Total CPU time (on all processors): 00:00:07

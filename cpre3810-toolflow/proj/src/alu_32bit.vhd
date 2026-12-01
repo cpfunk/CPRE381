@@ -188,7 +188,8 @@ begin
     s_LTU <= not s_C;
 
     -- equality comparison
-    s_EQ <= '1' when (s_ADD_SUB = x"00000000") else '0';
+    -- Faster (parallel: skips the 32-bit adder completely)
+    s_EQ <= '1' when (i_A = i_B) else '0';
     -------------------------------
     --  FLAG OUTPUT ASSIGNMENTS  --
     -------------------------------
