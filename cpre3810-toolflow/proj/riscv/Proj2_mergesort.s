@@ -15,9 +15,9 @@
 main:
 
     # print unsorted array to output for testing purposes
-    # rearr: placed lasw3 t0, array_size after la a0 so its 5 instructions hide a0 latency
-    lasw3 a0, array # array = array
-    lasw3 t0, array_size # get get address for array_size
+    # rearr: placed la t0, array_size after la a0 so its 5 instructions hide a0 latency
+    la a0, array # array = array
+    la t0, array_size # get get address for array_size
     
     
     
@@ -34,7 +34,7 @@ main:
     
     
 
-    lasw3 t0, array_size
+    la t0, array_size
     
     
     
@@ -80,7 +80,7 @@ sort:
     sw a1, 4(sp)
     
     # a0 = array
-    lasw3 a1, temp_array
+    la a1, temp_array
     
     
     
