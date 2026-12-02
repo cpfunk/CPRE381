@@ -1,0 +1,160 @@
+QuestaSim-64 vcom 2026.2 Compiler 2026.05 May 18 2026
+Start time: 14:34:49 on Dec 02,2026
+vcom -2008 -work internal/ModelSimContainer/work proj/src/RISCV_types.vhd internal/testpy/tb.vhd proj/src/std_logic_vector_array.vhd proj/src/pc.vhd proj/src/and_32bit.vhd proj/src/invg.vhd proj/src/or_32bit.vhd proj/src/decoder_1toN.vhd proj/src/dmem_system.vhd proj/src/regs.vhd proj/src/mux2t1_N.vhd proj/src/adder_1bit.vhd proj/src/adder_32bit.vhd proj/src/bus_mux_Nto1.vhd proj/src/xorg2.vhd proj/src/imm_ctrl.vhd proj/src/flip_32bit.vhd proj/src/shift_32bit.vhd proj/src/andg2.vhd proj/src/reg.vhd proj/src/RISCV_types.vhd proj/src/dffg.vhd proj/src/org2.vhd proj/src/alu_32bit.vhd proj/src/reg_file.vhd proj/src/shift_right_fixed.vhd proj/src/subword_read.vhd proj/src/add_sub_32bit.vhd proj/src/mux2t1.vhd proj/src/subword_write.vhd proj/src/xor_32bit.vhd proj/src/ones_comp_nbit.vhd proj/src/control_unit.vhd proj/src/TopLevel/RISCV_Processor.vhd proj/src/TopLevel/mem.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+** Warning: proj/src/RISCV_types.vhd(15): (vcom-1615) Existing package 'RISCV_types' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/RISCV_types.vhd(15) will be overwritten.
+-- Compiling package RISCV_types
+-- Compiling package body RISCV_types
+-- Loading package RISCV_types
+-- Loading package std_logic_textio
+-- Loading package ENV
+** Warning: internal/testpy/tb.vhd(25): (vcom-1615) Existing entity 'tb' at /home/cpfunk/CPRE381/cpre3810-toolflow/internal/testpy/tb.vhd(25) will be overwritten.
+-- Compiling entity tb
+** Warning: internal/testpy/tb.vhd(32): (vcom-1615) Existing architecture 'tb(mixed)' at /home/cpfunk/CPRE381/cpre3810-toolflow/internal/testpy/tb.vhd(32) will be overwritten.
+-- Compiling architecture mixed of tb
+** Warning: proj/src/std_logic_vector_array.vhd(4): (vcom-1615) Existing package 'std_logic_vector_array' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/std_logic_vector_array.vhd(4) will be overwritten.
+-- Compiling package std_logic_vector_array
+-- Compiling package body std_logic_vector_array
+-- Loading package std_logic_vector_array
+-- Loading package NUMERIC_STD
+** Warning: proj/src/pc.vhd(8): (vcom-1615) Existing entity 'PC' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/pc.vhd(8) will be overwritten.
+-- Compiling entity PC
+** Warning: proj/src/pc.vhd(21): (vcom-1615) Existing architecture 'PC(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/pc.vhd(21) will be overwritten.
+-- Compiling architecture rtl of PC
+-- Loading package RISCV_types
+** Warning: proj/src/and_32bit.vhd(6): (vcom-1615) Existing entity 'AND_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/and_32bit.vhd(6) will be overwritten.
+-- Compiling entity AND_32BIT
+** Warning: proj/src/and_32bit.vhd(18): (vcom-1615) Existing architecture 'AND_32BIT(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/and_32bit.vhd(18) will be overwritten.
+-- Compiling architecture rtl of AND_32BIT
+** Warning: proj/src/invg.vhd(23): (vcom-1615) Existing entity 'invg' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/invg.vhd(23) will be overwritten.
+-- Compiling entity invg
+** Warning: proj/src/invg.vhd(30): (vcom-1615) Existing architecture 'invg(dataflow)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/invg.vhd(30) will be overwritten.
+-- Compiling architecture dataflow of invg
+** Warning: proj/src/or_32bit.vhd(6): (vcom-1615) Existing entity 'OR_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/or_32bit.vhd(6) will be overwritten.
+-- Compiling entity OR_32BIT
+** Warning: proj/src/or_32bit.vhd(18): (vcom-1615) Existing architecture 'OR_32BIT(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/or_32bit.vhd(18) will be overwritten.
+-- Compiling architecture rtl of OR_32BIT
+-- Loading package MATH_REAL
+** Warning: proj/src/decoder_1toN.vhd(6): (vcom-1615) Existing entity 'DECODER_1TON' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/decoder_1toN.vhd(6) will be overwritten.
+-- Compiling entity DECODER_1TON
+** Warning: proj/src/decoder_1toN.vhd(18): (vcom-1615) Existing architecture 'DECODER_1TON(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/decoder_1toN.vhd(18) will be overwritten.
+-- Compiling architecture rtl of DECODER_1TON
+** Warning: proj/src/dmem_system.vhd(14): (vcom-1615) Existing entity 'dmem_subsystem' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/dmem_system.vhd(14) will be overwritten.
+-- Compiling entity dmem_subsystem
+** Warning: proj/src/dmem_system.vhd(37): (vcom-1615) Existing architecture 'dmem_subsystem(structural)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/dmem_system.vhd(37) will be overwritten.
+-- Compiling architecture structural of dmem_subsystem
+** Warning: proj/src/regs.vhd(5): (vcom-1615) Existing entity 'REGS' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/regs.vhd(5) will be overwritten.
+-- Compiling entity REGS
+** Warning: proj/src/regs.vhd(19): (vcom-1615) Existing architecture 'REGS(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/regs.vhd(19) will be overwritten.
+-- Compiling architecture rtl of REGS
+** Warning: proj/src/mux2t1_N.vhd(21): (vcom-1615) Existing entity 'mux2t1_N' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/mux2t1_N.vhd(21) will be overwritten.
+-- Compiling entity mux2t1_N
+** Warning: proj/src/mux2t1_N.vhd(30): (vcom-1615) Existing architecture 'mux2t1_N(structural)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/mux2t1_N.vhd(30) will be overwritten.
+-- Compiling architecture structural of mux2t1_N
+** Warning: proj/src/adder_1bit.vhd(4): (vcom-1615) Existing entity 'adder_1bit' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd(4) will be overwritten.
+-- Compiling entity adder_1bit
+** Warning: proj/src/adder_1bit.vhd(14): (vcom-1615) Existing architecture 'adder_1bit(structural)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/adder_1bit.vhd(14) will be overwritten.
+-- Compiling architecture structural of adder_1bit
+** Warning: proj/src/adder_32bit.vhd(4): (vcom-1615) Existing entity 'ADDER_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/adder_32bit.vhd(4) will be overwritten.
+-- Compiling entity ADDER_32BIT
+** Warning: proj/src/adder_32bit.vhd(18): (vcom-1615) Existing architecture 'ADDER_32BIT(structural)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/adder_32bit.vhd(18) will be overwritten.
+-- Compiling architecture structural of ADDER_32BIT
+** Warning: proj/src/bus_mux_Nto1.vhd(8): (vcom-1615) Existing entity 'BUS_MUX_NTO1' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/bus_mux_Nto1.vhd(8) will be overwritten.
+-- Compiling entity BUS_MUX_NTO1
+** Warning: proj/src/bus_mux_Nto1.vhd(21): (vcom-1615) Existing architecture 'BUS_MUX_NTO1(structure)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/bus_mux_Nto1.vhd(21) will be overwritten.
+-- Compiling architecture structure of BUS_MUX_NTO1
+** Warning: proj/src/xorg2.vhd(23): (vcom-1615) Existing entity 'xorg2' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/xorg2.vhd(23) will be overwritten.
+-- Compiling entity xorg2
+** Warning: proj/src/xorg2.vhd(31): (vcom-1615) Existing architecture 'xorg2(dataflow)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/xorg2.vhd(31) will be overwritten.
+-- Compiling architecture dataflow of xorg2
+** Warning: proj/src/imm_ctrl.vhd(6): (vcom-1615) Existing entity 'IMM_CTRL' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/imm_ctrl.vhd(6) will be overwritten.
+-- Compiling entity IMM_CTRL
+** Warning: proj/src/imm_ctrl.vhd(23): (vcom-1615) Existing architecture 'IMM_CTRL(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/imm_ctrl.vhd(23) will be overwritten.
+-- Compiling architecture rtl of IMM_CTRL
+** Warning: proj/src/flip_32bit.vhd(5): (vcom-1615) Existing entity 'FLIP_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/flip_32bit.vhd(5) will be overwritten.
+-- Compiling entity FLIP_32BIT
+** Warning: proj/src/flip_32bit.vhd(16): (vcom-1615) Existing architecture 'FLIP_32BIT(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/flip_32bit.vhd(16) will be overwritten.
+-- Compiling architecture rtl of FLIP_32BIT
+** Warning: proj/src/shift_32bit.vhd(7): (vcom-1615) Existing entity 'SHIFT_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd(7) will be overwritten.
+-- Compiling entity SHIFT_32BIT
+** Warning: proj/src/shift_32bit.vhd(21): (vcom-1615) Existing architecture 'SHIFT_32BIT(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/shift_32bit.vhd(21) will be overwritten.
+-- Compiling architecture rtl of SHIFT_32BIT
+** Warning: proj/src/andg2.vhd(23): (vcom-1615) Existing entity 'andg2' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/andg2.vhd(23) will be overwritten.
+-- Compiling entity andg2
+** Warning: proj/src/andg2.vhd(31): (vcom-1615) Existing architecture 'andg2(dataflow)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/andg2.vhd(31) will be overwritten.
+-- Compiling architecture dataflow of andg2
+** Warning: proj/src/reg.vhd(4): (vcom-1615) Existing entity 'reg' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/reg.vhd(4) will be overwritten.
+-- Compiling entity reg
+** Warning: proj/src/reg.vhd(15): (vcom-1615) Existing architecture 'reg(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/reg.vhd(15) will be overwritten.
+-- Compiling architecture rtl of reg
+** Warning: proj/src/RISCV_types.vhd(15): (vcom-1615) Existing package 'RISCV_types' at line 18 will be overwritten.
+-- Compiling package RISCV_types
+** Warning: proj/src/RISCV_types.vhd(32): (vcom-1615) Existing package body 'RISCV_types(body)' at line 32 will be overwritten.
+-- Compiling package body RISCV_types
+-- Loading package RISCV_types
+** Warning: proj/src/dffg.vhd(23): (vcom-1615) Existing entity 'dffg' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/dffg.vhd(23) will be overwritten.
+-- Compiling entity dffg
+** Warning: proj/src/dffg.vhd(33): (vcom-1615) Existing architecture 'dffg(mixed)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/dffg.vhd(33) will be overwritten.
+-- Compiling architecture mixed of dffg
+** Warning: proj/src/org2.vhd(23): (vcom-1615) Existing entity 'org2' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/org2.vhd(23) will be overwritten.
+-- Compiling entity org2
+** Warning: proj/src/org2.vhd(31): (vcom-1615) Existing architecture 'org2(dataflow)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/org2.vhd(31) will be overwritten.
+-- Compiling architecture dataflow of org2
+-- Loading package RISCV_types
+** Warning: proj/src/alu_32bit.vhd(6): (vcom-1615) Existing entity 'ALU_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd(6) will be overwritten.
+-- Compiling entity ALU_32BIT
+** Warning: proj/src/alu_32bit.vhd(32): (vcom-1615) Existing architecture 'ALU_32BIT(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/alu_32bit.vhd(32) will be overwritten.
+-- Compiling architecture rtl of ALU_32BIT
+** Warning: proj/src/alu_32bit.vhd(206): (vcom-1074) Non-locally static OTHERS choice is allowed only if it is the only choice of the only association.
+** Warning: proj/src/alu_32bit.vhd(209): (vcom-1074) Non-locally static OTHERS choice is allowed only if it is the only choice of the only association.
+** Warning: proj/src/reg_file.vhd(6): (vcom-1615) Existing entity 'reg_file' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/reg_file.vhd(6) will be overwritten.
+-- Compiling entity reg_file
+** Warning: proj/src/reg_file.vhd(22): (vcom-1615) Existing architecture 'reg_file(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/reg_file.vhd(22) will be overwritten.
+-- Compiling architecture rtl of reg_file
+** Warning: proj/src/shift_right_fixed.vhd(8): (vcom-1615) Existing entity 'SHIFT_RIGHT_FIXED' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/shift_right_fixed.vhd(8) will be overwritten.
+-- Compiling entity SHIFT_RIGHT_FIXED
+** Warning: proj/src/shift_right_fixed.vhd(21): (vcom-1615) Existing architecture 'SHIFT_RIGHT_FIXED(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/shift_right_fixed.vhd(21) will be overwritten.
+-- Compiling architecture rtl of SHIFT_RIGHT_FIXED
+** Warning: proj/src/subword_read.vhd(14): (vcom-1615) Existing entity 'subword_read' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/subword_read.vhd(14) will be overwritten.
+-- Compiling entity subword_read
+** Warning: proj/src/subword_read.vhd(24): (vcom-1615) Existing architecture 'subword_read(dataflow)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/subword_read.vhd(24) will be overwritten.
+-- Compiling architecture dataflow of subword_read
+** Warning: proj/src/add_sub_32bit.vhd(4): (vcom-1615) Existing entity 'ADD_SUB_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/add_sub_32bit.vhd(4) will be overwritten.
+-- Compiling entity ADD_SUB_32BIT
+** Warning: proj/src/add_sub_32bit.vhd(18): (vcom-1615) Existing architecture 'ADD_SUB_32BIT(structural)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/add_sub_32bit.vhd(18) will be overwritten.
+-- Compiling architecture structural of ADD_SUB_32BIT
+** Warning: proj/src/mux2t1.vhd(4): (vcom-1615) Existing entity 'mux2t1' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/mux2t1.vhd(4) will be overwritten.
+-- Compiling entity mux2t1
+** Warning: proj/src/mux2t1.vhd(13): (vcom-1615) Existing architecture 'mux2t1(structural)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/mux2t1.vhd(13) will be overwritten.
+-- Compiling architecture structural of mux2t1
+** Warning: proj/src/mux2t1.vhd(70): (vcom-1615) Existing architecture 'mux2t1(dataflow)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/mux2t1.vhd(70) will be overwritten.
+-- Compiling architecture dataflow of mux2t1
+-- Loading entity mux2t1
+** Warning: proj/src/subword_write.vhd(14): (vcom-1615) Existing entity 'subword_write' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/subword_write.vhd(14) will be overwritten.
+-- Compiling entity subword_write
+** Warning: proj/src/subword_write.vhd(27): (vcom-1615) Existing architecture 'subword_write(dataflow)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/subword_write.vhd(27) will be overwritten.
+-- Compiling architecture dataflow of subword_write
+** Warning: proj/src/xor_32bit.vhd(6): (vcom-1615) Existing entity 'XOR_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/xor_32bit.vhd(6) will be overwritten.
+-- Compiling entity XOR_32BIT
+** Warning: proj/src/xor_32bit.vhd(18): (vcom-1615) Existing architecture 'XOR_32BIT(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/xor_32bit.vhd(18) will be overwritten.
+-- Compiling architecture rtl of XOR_32BIT
+** Warning: proj/src/ones_comp_nbit.vhd(4): (vcom-1615) Existing entity 'ONES_COMP_32BIT' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd(4) will be overwritten.
+-- Compiling entity ONES_COMP_32BIT
+** Warning: proj/src/ones_comp_nbit.vhd(13): (vcom-1615) Existing architecture 'ONES_COMP_32BIT(structural)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/ones_comp_nbit.vhd(13) will be overwritten.
+-- Compiling architecture structural of ONES_COMP_32BIT
+** Warning: proj/src/control_unit.vhd(16): (vcom-1615) Existing entity 'control_unit' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/control_unit.vhd(17) will be overwritten.
+-- Compiling entity control_unit
+** Warning: proj/src/control_unit.vhd(55): (vcom-1615) Existing architecture 'control_unit(dataflow)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/control_unit.vhd(30) will be overwritten.
+-- Compiling architecture dataflow of control_unit
+** Warning: proj/src/TopLevel/RISCV_Processor.vhd(25): (vcom-1615) Existing entity 'RISCV_Processor' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd(24) will be overwritten.
+-- Compiling entity RISCV_Processor
+** Warning: proj/src/TopLevel/RISCV_Processor.vhd(36): (vcom-1615) Existing architecture 'RISCV_Processor(structure)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/TopLevel/RISCV_Processor.vhd(35) will be overwritten.
+-- Compiling architecture structure of RISCV_Processor
+** Warning: proj/src/TopLevel/mem.vhd(8): (vcom-1615) Existing entity 'mem' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/TopLevel/mem.vhd(8) will be overwritten.
+-- Compiling entity mem
+** Warning: proj/src/TopLevel/mem.vhd(29): (vcom-1615) Existing architecture 'mem(rtl)' at /home/cpfunk/CPRE381/cpre3810-toolflow/proj/src/TopLevel/mem.vhd(29) will be overwritten.
+-- Compiling architecture rtl of mem
+vcom: End time: 14:34:49 on Dec 02,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 71
